@@ -1,83 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Configurando um documento html</title>
-    <style>
-        p{
-            background-color: rgb(187, 244, 227);
-        }
-    </style>
-    <script>
-        window.alert("Preparado para novas descobertas?");
-    </script>
+    <link rel="stylesheet" href="style.css">
+    <title>Estrutura e Elementos Semânticos</title>
 </head>
 <body>
-   
+    <a href="index.html" class="voltar">← Voltar para página inicial</a>
+
     <header>
-        <h1>Exemplo usando elementos semanticos de estrutura</h1>
+        <h1>Exemplo usando elementos semânticos de estrutura</h1>
         <nav>
-            <lia><a href="">link1</a><a href="">link2</a><a href="">link3</a><a href="">link4</a></lia>
+            <ul>
+                <li><a href="#">Link 1</a></li>
+                <li><a href="#">Link 2</a></li>
+                <li><a href="#">Link 3</a></li>
+                <li><a href="#">Link 4</a></li>
+            </ul>
         </nav>
     </header>
+
     <main>
         <article>
             <h2>Introdução</h2>
+            <p>Ao acessar uma página web através de um navegador, ele é capaz de interpretar o código HTML e renderizá-lo de forma compreensível para o usuário final, exibindo textos, botões etc. com as configurações definidas por meio das diversas tags que essa linguagem dispõe.</p>
+            <p>Atualmente a HTML encontra-se na versão 5 e é padronizada pelo W3C (World Wide Web Consortium), uma organização internacional responsável por estabelecer padrões para a internet, como a linguagem XML, CSS e o SOAP.</p>
+            <p>Embora o DOCTYPE não seja uma tag HTML, ela deve ser a primeira linha antes do código, pois se tratar de uma instrução que indica ao navegador ou outro meio qual a versão de marcação o código foi escrito.</p>
+            <p>Em versões anteriores, era necessário referenciar o DTD (Document Type Definition) diretamente no código DOCTYPE. Com o HTML5, essa referência fica por responsabilidade do próprio navegador.</p>
 
-            <p>Ao acessar uma página web através de um navegador, ele é capaz de interpretar o código HTML e renderizá-lo de forma
-                compreensível para o usuário final, exibindo textos, botões etc. com as configurações definidas por meio das
-                diversas tags que essa linguagem dispõe.
-            
-                Atualmente a HTML encontra-se na versão 5 e é padronizada pelo W3C (World Wide Web Consortium), uma organização
-                internacional responsável por estabelecer padrões para a internet, como a linguagem XML, CSS e o SOAP.</p>
-            
-            <p>
-                Embora o DOCTYPE não seja uma tag HTML, ela deve ser a primeira linha antes do código, pois se tratar de uma
-                instrução que indica ao navegador ou outro meio qual a versão de marcação o código foi escrito.
-            
-                Em versões anteriores, era necessário referenciar o DTD (Document Type Definition) diretamente no código DOCTYPE.
-                Com o HTML5, essa referência fica por responsabilidade do próprio navegador.
-            </p>
-            
-               <h2>Desenvolvimento</h2>
-                <p>
-                    Para que serve o rumo é azimute?
-                    Originalmente, representa uma direção definida em função de sua separação angular a um ponto de origem, o Norte
-                    astronômico. Em Navegação, o conceito de azimute geralmente é usado no sentido de direção. Por convenção, no primeiro
-                    Quadrante, azimute e rumo têm o mesmo significado.
-                </p>
-                <h2>Conclusão</h2>
-            <p>A Terra pode ser dividida em duas metades ou hemisférios, que é um termo derivado da Grécia Antiga, e traduzido por “metade de uma esfera”. Por exemplo, o globo pode ser dividido nos hemisférios Norte e Sul, que são separados pelo Equador, ou nos hemisférios Leste e Oeste, que são separados pelo Meridiano Principal.
+            <h2>Desenvolvimento</h2>
+            <p>Para que serve o rumo é azimute? Originalmente, representa uma direção definida em função de sua separação angular a um ponto de origem, o Norte astronômico. Em Navegação, o conceito de azimute geralmente é usado no sentido de direção. Por convenção, no primeiro Quadrante, azimute e rumo têm o mesmo significado.</p>
 
-                O Hemisfério Sul é a metade da Terra a sul do Equador, e contém pelo menos parte dos cinco continentes, quatro oceanos,
-                e várias ilhas. Os cinco continentes localizados no Hemisfério Sul são a Antárctida, África, Austrália, América do Sul,
-                e Ásia. Contudo, destes continentes, apenas a Austrália e a Antárctida estão completamente dentro do Hemisfério Sul.
-                Cerca de 800 milhões de pessoas vivem nesta metade da Terra. Com uma população estimada em 261 milhões, a Indonésia é a
-                nação mais populosa que se encontra, pelo menos em parte, dentro do Hemisfério Sul, enquanto que o Brasil é o segundo
-                mais populoso, com uma população estimada em 200 milhões.
-            </p>
+            <h2>Conclusão</h2>
+            <p>A Terra pode ser dividida em duas metades ou hemisférios, que é um termo derivado da Grécia Antiga, e traduzido por "metade de uma esfera". Por exemplo, o globo pode ser dividido nos hemisférios Norte e Sul, que são separados pelo Equador, ou nos hemisférios Leste e Oeste, que são separados pelo Meridiano Principal.</p>
+            <p>O Hemisfério Sul é a metade da Terra a sul do Equador, e contém pelo menos parte dos cinco continentes, quatro oceanos, e várias ilhas. Os cinco continentes localizados no Hemisfério Sul são a Antárctida, África, Austrália, América do Sul, e Ásia. Contudo, destes continentes, apenas a Austrália e a Antárctida estão completamente dentro do Hemisfério Sul. Cerca de 800 milhões de pessoas vivem nesta metade da Terra. Com uma população estimada em 261 milhões, a Indonésia é a nação mais populosa que se encontra, pelo menos em parte, dentro do Hemisfério Sul, enquanto que o Brasil é o segundo mais populoso, com uma população estimada em 200 milhões.</p>
+
             <aside>
-
                 <h2>Informações adicionais</h2>
                 <p>Navegação secundária ou informações adicionais relacionados ao conteúdo principal/artigo</p>
-
-
-
             </aside>
         </article>
     </main>
+
     <footer>
-        <h2>Rodapé da página</h2>
+        <p>&copy; 2026 Carlos de Sá Lima — Jacareí, SP</p>
     </footer>
-
-
-
-
-
-
-
-
 </body>
 </html>

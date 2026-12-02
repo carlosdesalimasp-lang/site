@@ -1,87 +1,116 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Maiores Bilheterias do Cinema</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+    </style>
 </head>
-<!--table>tr*10>td*4-->
-<!---->
 <body>
-    <a href="index.html">voltar para página inicial</a>
-    <table border="3">
-        <CAPTion>As melhores bilheterias da historia do cinema conforme <cite><a href="https://www.bing.com/videos/search?q=filmes+com+as+melhores+bilheterias+da+historia&qpvt=filmes+com+as+melhores+bilheterias+da+historia&FORM=VDRE">BING</a></cite></CAPTion>
+    <a href="index.html" class="voltar">← Voltar para página inicial</a>
+
+    <h1>Maiores Bilheterias da História do Cinema</h1>
+    
+    <table>
+        <caption>Conforme dados de <cite><a href="https://www.bing.com/videos/search?q=filmes+com+as+melhores+bilheterias+da+historia" target="_blank">BING</a></cite></caption>
         <thead>
             <tr>
                 <th>Nome do filme</th>
-                <th>Ano do lançamento</th>
-                <th>Estudio</th>
-                <th>total arrecadado</th>
+                <th>Ano de lançamento</th>
+                <th>Estúdio</th>
+                <th>Total arrecadado (estimado)</th>
             </tr>
         </thead>
         <tbody>
-            <td>Avatar</td>
-            <td>2009</td>
-            <td>Fox</td>
-            <td>R$ 3000</td>
-        
+            <tr>
+                <td>Avatar</td>
+                <td>2009</td>
+                <td>20th Century Fox</td>
+                <td>US$ 2,9 bilhões</td>
             </tr>
-        </thead>
-            <td>Vingadores Ultimato</td>
-            <td>2019</td>
-            <td>Wall Disney</td>
-            <td>R$ 7400</td>
-        </tr>
-        <tr>
-            <td>Titanic</td>
-            <td>1999</td>
-            <td>Paramount</td>
-            <td>R$ 15000</td>
-        </tr>
-        <tr>
-            <td>Star Wars</td>
-            <td>2015</td>
-            <td>Wall Disney</td>
-            <td>R$ 9000</td>
-        </tr>
-        <tr>
-            <td>Vingadores Guerra infinita</td>
-            <td>2018</td>
-            <td>Wall Disney</td>
-            <td>R$ 60000</td>
-        </tr>
-        <tr>
-            <td>O Rei Leão</td>
-            <td>2019</td>
-            <td>Wall Disney</td>
-            <td></td>
-        </tr>
-        <tr>
-            <td>Jurassic World</td>
-            <td>2015</td>
-            <td>Universal</td>
-            <td>R$ 5500</td>
-        </tr>
-        <tr>
-            <td>Os vingadores</td>
-            <td>2012</td>
-            <td>Wall Disney</td>
-            <td>R$ 6700</td>
-        </tr>
-        <tr>
-            <td>Velozes e furiosos 7</td>
-            <td>2015</td>
-            <td>Universal</td>
-            <td>R$ 3654</td>
-        </tr>
-        <tr>
-            <td>Frozen</td>
-            <td>2019</td>
-            <td>Wall Disney</td>
-            <td>R$ 1870</td>
-        </tr>
-        </tbody>        
+            <tr>
+                <td>Vingadores: Ultimato</td>
+                <td>2019</td>
+                <td>Walt Disney Studios</td>
+                <td>US$ 2,8 bilhões</td>
+            </tr>
+            <tr>
+                <td>Titanic</td>
+                <td>1997</td>
+                <td>Paramount / 20th Century Fox</td>
+                <td>US$ 2,2 bilhões</td>
+            </tr>
+            <tr>
+                <td>Star Wars: O Despertar da Força</td>
+                <td>2015</td>
+                <td>Walt Disney Studios</td>
+                <td>US$ 2,0 bilhões</td>
+            </tr>
+            <tr>
+                <td>Vingadores: Guerra Infinita</td>
+                <td>2018</td>
+                <td>Walt Disney Studios</td>
+                <td>US$ 2,0 bilhões</td>
+            </tr>
+            <tr>
+                <td>O Rei Leão (2019)</td>
+                <td>2019</td>
+                <td>Walt Disney Studios</td>
+                <td>US$ 1,6 bilhões</td>
+            </tr>
+            <tr>
+                <td>Jurassic World: O Mundo dos Dinossauros</td>
+                <td>2015</td>
+                <td>Universal Pictures</td>
+                <td>US$ 1,6 bilhões</td>
+            </tr>
+            <tr>
+                <td>Os Vingadores</td>
+                <td>2012</td>
+                <td>Walt Disney Studios</td>
+                <td>US$ 1,5 bilhões</td>
+            </tr>
+            <tr>
+                <td>Velozes e Furiosos 7</td>
+                <td>2015</td>
+                <td>Universal Pictures</td>
+                <td>US$ 1,5 bilhões</td>
+            </tr>
+            <tr>
+                <td>Frozen 2</td>
+                <td>2019</td>
+                <td>Walt Disney Studios</td>
+                <td>US$ 1,4 bilhões</td>
+            </tr>
+        </tbody>
     </table>
+
+    <footer>
+        <p>&copy; 2026 Carlos de Sá Lima — Jacareí, SP</p>
+    </footer>
 </body>
 </html>
